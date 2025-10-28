@@ -1,0 +1,2 @@
+numpy @ file:///D:/bld/bld/rattler-build_numpy_1757504921/work/dist/numpy-2.3.3-cp313-cp313-win_amd64.whl#sha256=7123fd08ae2ee4ef342228a7bb6f023138ac585d68d983d5db908f6c98e595fb
+pyodbc @ file:///D:/bld/pyodbc_1756751972233/work

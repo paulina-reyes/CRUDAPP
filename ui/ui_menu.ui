@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>650</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo para los botones principales de la ventana de Catálogos */
+QPushButton {
+    background-color: #5cb85c;      /* Un color verde amigable */
+    color: white;                   /* Letra blanca */
+    border: 1px solid #4cae4c;      /* Borde sutil del mismo color */
+    border-radius: 8px;             /* Bordes ligeramente redondeados */
+    padding: 12px 30px;
+    margin: 8px;
+    font-size: 14pt;
+}
+
+/* Efecto al pasar el ratón */
+QPushButton:hover {
+    background-color: #4cae4c;
+}
+
+/* Estilo para el título */
+QLabel#lbl_titulo { /* Asumiendo que el objectName del título es lbl_titulo */
+    color: #333333;
+    font-size: 26pt;
+    font-weight: 700;
+}
+
+/* 🔴 ESTILO ESPECÍFICO PARA EL BOTÓN ROJO 🔴 */
+/* Utiliza # seguido del objectName del botón */
+QPushButton#cerrar {
+    background-color: #d9534f; /* Color rojo */
+    border: 1px solid #d43f3a; /* Borde rojo más oscuro */
+	font-size: 10pt;
+}
+
+/* 🔴 Efecto hover para el botón rojo 🔴 */
+QPushButton#cerrar:hover {
+    background-color: #d43f3a; /* Se oscurece al pasar el ratón */
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="frame_catalogo">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>160</y>
+      <width>411</width>
+      <height>311</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QFrame#frame_catalogo { /* Asumiendo que el contenedor se llama frame_catalogo */
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #ddd; /* Borde muy claro */
+}</string>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Raised</enum>
+    </property>
+    <widget class="QWidget" name="layoutWidget">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>70</y>
+       <width>271</width>
+       <height>181</height>
+      </rect>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QPushButton" name="productos">
+        <property name="text">
+         <string>Productos</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="clientes">
+        <property name="text">
+         <string>Clientes</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>30</y>
+       <width>269</width>
+       <height>37</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Catálogos</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="cerrar">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>231</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Cerrar sesión</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
